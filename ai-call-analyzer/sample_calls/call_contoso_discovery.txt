@@ -1,0 +1,10 @@
+Rep: Thanks for joining today. Could you tell me a bit about your role?
+Prospect: Sure, I'm the VP of Infrastructure at Contoso. I own our cloud platform and the infra budget.
+Rep: Great. Where do your workloads run today?
+Prospect: Almost everything is on Azure. We spend roughly $80k a month on Azure, and managed disks are a big part of that.
+Rep: What's driving the conversation now?
+Prospect: Storage cost keeps climbing. Our teams over-provision disks because nobody wants to risk downtime, and resizing is manual.
+Rep: That's a common pattern. How are you thinking about timing?
+Prospect: We have budget approved for cost optimization this quarter. If the numbers look right, we'd like to start a pilot on two subscriptions.
+Rep: Perfect. I'll set up a technical demo with our engineer and share a proposal for the pilot.
+Prospect: Sounds good.

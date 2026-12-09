@@ -1,0 +1,28 @@
+{
+  "icp": {
+    "cloud_points": {"Azure": 35, "Multi-cloud": 25, "AWS": 15, "GCP": 15, "Unknown": 0},
+    "target_industries": ["Software", "Fintech", "Healthcare IT", "Ecommerce", "Data & Analytics"],
+    "industry_points": 25,
+    "employee_bands": [
+      {"min": 200, "max": 5000, "points": 25},
+      {"min": 50, "max": 199, "points": 12},
+      {"min": 5001, "max": 1000000, "points": 15}
+    ],
+    "b2b_points": 15
+  },
+  "intent": {
+    "signal_points": {
+      "cloud_migration": 25,
+      "finops_hiring": 20,
+      "recent_funding": 15,
+      "champion_job_change": 25
+    },
+    "website_visit_points": 1,
+    "website_visit_cap": 15
+  },
+  "tiers": [
+    {"name": "Tier 1", "min_icp": 70, "min_intent": 50},
+    {"name": "Tier 2", "min_icp": 50, "min_intent": 25},
+    {"name": "Tier 3", "min_icp": 0, "min_intent": 0}
+  ]
+}

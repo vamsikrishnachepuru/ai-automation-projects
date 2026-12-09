@@ -1,0 +1,13 @@
+company,domain,industry,employees,business_model,cloud_provider,signal_cloud_migration,signal_finops_hiring,signal_recent_funding,signal_champion_job_change,website_visits_30d
+Contoso Ltd,contoso.example,Software,1200,B2B,Azure,1,1,0,1,9
+Fabrikam Inc,fabrikam.example,Fintech,850,B2B,Azure,0,1,1,0,4
+Northwind Traders,northwind.example,Ecommerce,400,B2C,AWS,1,0,0,0,2
+Tailspin Toys,tailspin.example,Retail,3000,B2C,GCP,0,0,0,0,0
+Adventure Works,adventureworks.example,Healthcare IT,650,B2B,Multi-cloud,1,0,1,0,12
+Proseware,proseware.example,Software,120,B2B,Azure,0,0,1,0,3
+Litware,litware.example,Data & Analytics,2200,B2B,AWS,0,1,0,1,6
+Wide World Importers,wideworld.example,Logistics,9000,B2B,Azure,0,0,0,0,1
+Woodgrove Bank,woodgrove.example,Fintech,15000,B2B,Multi-cloud,1,1,0,0,20
+Lucerne Publishing,lucerne.example,Media,80,B2C,Unknown,0,0,0,0,0
+Coho Winery,coho.example,Food & Beverage,45,B2C,AWS,0,0,0,0,0
+Margie's Travel,margiestravel.example,Software,310,B2B,GCP,0,0,1,0,5

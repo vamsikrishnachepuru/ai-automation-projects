@@ -1,0 +1,13 @@
+rank,company,domain,tier,icp_score,intent_score,evidence
+1,Contoso Ltd,contoso.example,Tier 1,100,79,"Cloud: Azure (+35) | Target industry: Software (+25) | 1,200 employees (+25) | B2B (+15) | Cloud migration in the news (+25) | Hiring for FinOps / cloud cost roles (+20) | A past champion joined this company (+25) | 9 website visits in 30 days (+9)"
+2,Adventure Works,adventureworks.example,Tier 1,90,52,Cloud: Multi-cloud (+25) | Target industry: Healthcare IT (+25) | 650 employees (+25) | B2B (+15) | Cloud migration in the news (+25) | Raised funding in the last 12 months (+15) | 12 website visits in 30 days (+12)
+3,Woodgrove Bank,woodgrove.example,Tier 1,80,60,"Cloud: Multi-cloud (+25) | Target industry: Fintech (+25) | 15,000 employees (+15) | B2B (+15) | Cloud migration in the news (+25) | Hiring for FinOps / cloud cost roles (+20) | 20 website visits in 30 days (+15)"
+4,Litware,litware.example,Tier 1,80,51,"Cloud: AWS (+15) | Target industry: Data & Analytics (+25) | 2,200 employees (+25) | B2B (+15) | Hiring for FinOps / cloud cost roles (+20) | A past champion joined this company (+25) | 6 website visits in 30 days (+6)"
+5,Fabrikam Inc,fabrikam.example,Tier 2,100,39,Cloud: Azure (+35) | Target industry: Fintech (+25) | 850 employees (+25) | B2B (+15) | Hiring for FinOps / cloud cost roles (+20) | Raised funding in the last 12 months (+15) | 4 website visits in 30 days (+4)
+6,Northwind Traders,northwind.example,Tier 2,65,27,Cloud: AWS (+15) | Target industry: Ecommerce (+25) | 400 employees (+25) | Cloud migration in the news (+25) | 2 website visits in 30 days (+2)
+7,Proseware,proseware.example,Tier 3,87,18,Cloud: Azure (+35) | Target industry: Software (+25) | 120 employees (+12) | B2B (+15) | Raised funding in the last 12 months (+15) | 3 website visits in 30 days (+3)
+8,Margie's Travel,margiestravel.example,Tier 3,80,20,Cloud: GCP (+15) | Target industry: Software (+25) | 310 employees (+25) | B2B (+15) | Raised funding in the last 12 months (+15) | 5 website visits in 30 days (+5)
+9,Wide World Importers,wideworld.example,Tier 3,65,1,"Cloud: Azure (+35) | Industry outside target list: Logistics (+0) | 9,000 employees (+15) | B2B (+15) | 1 website visits in 30 days (+1)"
+10,Tailspin Toys,tailspin.example,Tier 3,40,0,"Cloud: GCP (+15) | Industry outside target list: Retail (+0) | 3,000 employees (+25)"
+11,Coho Winery,coho.example,Tier 3,15,0,"Cloud: AWS (+15) | Industry outside target list: Food & Beverage (+0) | 45 employees, below target size (+0)"
+12,Lucerne Publishing,lucerne.example,Tier 3,12,0,Cloud: Unknown (+0) | Industry outside target list: Media (+0) | 80 employees (+12)

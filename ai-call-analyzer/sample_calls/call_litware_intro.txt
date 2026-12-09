@@ -1,0 +1,8 @@
+Rep: Thanks for taking the call. What do you do at Litware?
+Prospect: I am a cloud engineer on the platform team.
+Rep: Which clouds are you using?
+Prospect: Mostly AWS, with a few things on Google Cloud for analytics.
+Rep: Is storage cost something your team looks at?
+Prospect: Sometimes. Our manager asks about cost now and then, but it isn't a priority right now.
+Rep: Would it help if I sent over some material?
+Prospect: Sure, send something over and I'll pass it along. We might evaluate tools next quarter.

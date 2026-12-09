@@ -1,0 +1,9 @@
+deal_id,deal_name,owner,stage,stage_entered_date,amount,space
+D-1001,Northwind Traders - Platform,Asha R,Discovery,2026-11-10,42000,northwind-deal
+D-1002,Contoso Ltd - Expansion,Daniel K,SQL,2026-11-25,65000,contoso-deal
+D-1003,Fabrikam Inc - Pilot,Meera S,Assessment,2026-10-20,120000,fabrikam-deal
+D-1004,Tailspin Toys - New Logo,Asha R,Proposal,2026-11-01,38000,tailspin-deal
+D-1005,Wide World Importers - Renewal,Rahul P,Discovery,2026-12-01,15000,wideworld-deal
+D-1006,Adventure Works - Platform,Daniel K,Assessment,2026-11-20,90000,adventureworks-deal
+D-1007,Proseware - Pilot,Meera S,SQL,2026-11-08,27000,proseware-deal
+D-1008,Litware - New Logo,Rahul P,Closed Won,2026-09-15,55000,litware-deal
